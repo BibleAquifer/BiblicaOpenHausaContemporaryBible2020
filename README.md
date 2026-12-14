@@ -8,6 +8,10 @@ _Biblica® Open Hausa Contemporary Bible 2020_ © 2009, 2020 [Biblica, Inc](http
 
 This resource is licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) license.
 
+## Audio
+
+© 2020 Biblica, Inc. and Davar Partners International. Licensed under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en) license.
+
 ## Structure
 
 The repository is organized by language codes, with each language folder containing USFM and USX content files.
