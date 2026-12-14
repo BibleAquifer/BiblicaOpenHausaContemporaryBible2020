@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "",
 "resource_code": "BiblicaOpenHausaContemporaryBible2020",
-"date_created": "2026-10-29",
+"date_created": "2026-12-14",
 "language": "hau",
 "localizations": [],
 "order": "canonical",
@@ -41,7 +41,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-10-29T16:30:35.254100"
+"dateCreated": "2026-12-14T15:15:36.126676"
 },
 "idAuthorities": {
 "aquifer": {
@@ -55,7 +55,7 @@
 "primary": {
 "aquifer": {
 "BiblicaOpenHausaContemporaryBible2020": {
-"timestamp": "2026-10-29T16:30:35.254100"
+"timestamp": "2026-12-14T15:15:36.126676"
 }
 }
 },
@@ -32741,6 +32741,468 @@
 "REV": []
 }
 },
+"audio/01GENOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 303634,
+"scope": {
+"GEN": []
+}
+},
+"audio/02EXOOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 240334,
+"scope": {
+"EXO": []
+}
+},
+"audio/03LEVOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 169851,
+"scope": {
+"LEV": []
+}
+},
+"audio/04NUMOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 253449,
+"scope": {
+"NUM": []
+}
+},
+"audio/05DEUOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 190531,
+"scope": {
+"DEU": []
+}
+},
+"audio/06JOSOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 130932,
+"scope": {
+"JOS": []
+}
+},
+"audio/07JDGOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 122496,
+"scope": {
+"JDG": []
+}
+},
+"audio/08RUTOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 17210,
+"scope": {
+"RUT": []
+}
+},
+"audio/091SAOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 161183,
+"scope": {
+"1SA": []
+}
+},
+"audio/102SAOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 137957,
+"scope": {
+"2SA": []
+}
+},
+"audio/111KIOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 160305,
+"scope": {
+"1KI": []
+}
+},
+"audio/122KIOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 142724,
+"scope": {
+"2KI": []
+}
+},
+"audio/131CHOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 185944,
+"scope": {
+"1CH": []
+}
+},
+"audio/142CHOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 165092,
+"scope": {
+"2CH": []
+}
+},
+"audio/15EZROHCB.timing.json": {
+"mimeType": "text/json",
+"size": 55603,
+"scope": {
+"EZR": []
+}
+},
+"audio/16NEHOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 80273,
+"scope": {
+"NEH": []
+}
+},
+"audio/17ESTOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 34211,
+"scope": {
+"EST": []
+}
+},
+"audio/18JOBOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 213693,
+"scope": {
+"JOB": []
+}
+},
+"audio/19PSAOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 506063,
+"scope": {
+"PSA": []
+}
+},
+"audio/20PROOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 181083,
+"scope": {
+"PRO": []
+}
+},
+"audio/21ECCOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 45139,
+"scope": {
+"ECC": []
+}
+},
+"audio/22SNGOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 24254,
+"scope": {
+"SNG": []
+}
+},
+"audio/23ISAOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 261879,
+"scope": {
+"ISA": []
+}
+},
+"audio/24JEROHCB.timing.json": {
+"mimeType": "text/json",
+"size": 272008,
+"scope": {
+"JER": []
+}
+},
+"audio/25LAMOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 30500,
+"scope": {
+"LAM": []
+}
+},
+"audio/26EZKOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 253803,
+"scope": {
+"EZK": []
+}
+},
+"audio/27DANOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 70689,
+"scope": {
+"DAN": []
+}
+},
+"audio/28HOSOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 40938,
+"scope": {
+"HOS": []
+}
+},
+"audio/29JOLOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 14693,
+"scope": {
+"JOL": []
+}
+},
+"audio/30AMOOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 29984,
+"scope": {
+"AMO": []
+}
+},
+"audio/31OBAOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 4367,
+"scope": {
+"OBA": []
+}
+},
+"audio/32JONOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 10217,
+"scope": {
+"JON": []
+}
+},
+"audio/33MICOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 21737,
+"scope": {
+"MIC": []
+}
+},
+"audio/34NAMOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 9779,
+"scope": {
+"NAM": []
+}
+},
+"audio/35HABOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 11480,
+"scope": {
+"HAB": []
+}
+},
+"audio/36ZEPOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 10913,
+"scope": {
+"ZEP": []
+}
+},
+"audio/37HAGOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 7829,
+"scope": {
+"HAG": []
+}
+},
+"audio/38ZECOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 43587,
+"scope": {
+"ZEC": []
+}
+},
+"audio/39MALOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 11543,
+"scope": {
+"MAL": []
+}
+},
+"audio/40MATOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 209768,
+"scope": {
+"MAT": []
+}
+},
+"audio/41MRKOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 131633,
+"scope": {
+"MRK": []
+}
+},
+"audio/42LUKOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 223965,
+"scope": {
+"LUK": []
+}
+},
+"audio/43JHNOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 171763,
+"scope": {
+"JHN": []
+}
+},
+"audio/44ACTOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 197357,
+"scope": {
+"ACT": []
+}
+},
+"audio/45ROMOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 85955,
+"scope": {
+"ROM": []
+}
+},
+"audio/461COOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 86959,
+"scope": {
+"1CO": []
+}
+},
+"audio/472COOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 52045,
+"scope": {
+"2CO": []
+}
+},
+"audio/48GALOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 29804,
+"scope": {
+"GAL": []
+}
+},
+"audio/49EPHOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 30938,
+"scope": {
+"EPH": []
+}
+},
+"audio/50PHPOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 20801,
+"scope": {
+"PHP": []
+}
+},
+"audio/51COLOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 19100,
+"scope": {
+"COL": []
+}
+},
+"audio/521THOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 18215,
+"scope": {
+"1TH": []
+}
+},
+"audio/532THOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 9779,
+"scope": {
+"2TH": []
+}
+},
+"audio/541TIOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 23000,
+"scope": {
+"1TI": []
+}
+},
+"audio/552TIOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 16832,
+"scope": {
+"2TI": []
+}
+},
+"audio/56TITOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 9590,
+"scope": {
+"TIT": []
+}
+},
+"audio/57PHMOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 5123,
+"scope": {
+"PHM": []
+}
+},
+"audio/58HEBOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 60786,
+"scope": {
+"HEB": []
+}
+},
+"audio/59JASOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 21806,
+"scope": {
+"JAS": []
+}
+},
+"audio/601PEOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 21239,
+"scope": {
+"1PE": []
+}
+},
+"audio/612PEOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 12425,
+"scope": {
+"2PE": []
+}
+},
+"audio/621JNOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 21239,
+"scope": {
+"1JN": []
+}
+},
+"audio/632JNOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 2855,
+"scope": {
+"2JN": []
+}
+},
+"audio/643JNOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 3233,
+"scope": {
+"3JN": []
+}
+},
+"audio/65JUDOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 5123,
+"scope": {
+"JUD": []
+}
+},
+"audio/66REVOHCB.timing.json": {
+"mimeType": "text/json",
+"size": 82224,
+"scope": {
+"REV": []
+}
+},
 "md/18.content.md": {
 "mimeType": "text/markdown",
 "size": 130226,
@@ -34132,6 +34594,9 @@
 "licenses": [
 {
 "url": "https://creativecommons.org/licenses/by-sa/4.0"
+},
+{
+"url": "https://creativecommons.org/licenses/by-sa/4.0/legalcode.en"
 }
 ],
 "shortStatements": [
@@ -34144,6 +34609,11 @@
 "statement": "<p>Biblica® Buɗaɗɗen Littafi Mai Tsarki, Sabon Rai Don Kowa™ (Bible) © 2009, 2020 Biblica, Inc",
 "mimetype": "text/html",
 "lang": "ha"
+},
+{
+"statement": "<p>Audio: © 2020 Biblica, Inc. and Davar Partners International. Licensed under CC BY-SA 4.0.</p>",
+"mimetype": "text/html",
+"lang": "en"
 }
 ]
 }
